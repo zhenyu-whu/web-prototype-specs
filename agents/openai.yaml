@@ -1,0 +1,4 @@
+interface:
+  display_name: "Web Prototype Specs"
+  short_description: "Reviewable, code-ready web prototype specs"
+  default_prompt: "Use $web-prototype-specs to turn PRD and architecture documents into a reviewable web prototype specification set, including implementation readiness artifacts when high-fidelity prototype code is next."
